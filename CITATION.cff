@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the versioned Zenodo research record."
+title: "Sequence-context audit of 12 p38-module probe sets on the MG-U74Av2 array"
+authors:
+  - family-names: Latif
+    given-names: Muhammad Sohail
+    orcid: "https://orcid.org/0000-0002-1769-530X"
+doi: "10.5281/zenodo.24712114"
